@@ -1,16 +1,26 @@
-# Ignore WordPress core
-wp-admin/
-wp-includes/
-
-# Ignore uploads & cache
+# WordPress core (optional if you want to manage via Git)
+wp-config.php
 wp-content/uploads/
 wp-content/cache/
-wp-content/upgrade/
+wp-content/backup-*
+wp-content/advanced-cache.php
+wp-content/*.log
 
-# Ignore dependencies
-node_modules/
-vendor/
-
-# Ignore system/OS files
+# OS files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node / build
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer / PHP
+vendor/
