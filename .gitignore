@@ -1,29 +1,16 @@
-# WordPress core files (optional – only if you’re not versioning core)
+# Ignore WordPress core
 wp-admin/
 wp-includes/
 
-# WordPress content – ignore uploads (media)
+# Ignore uploads & cache
 wp-content/uploads/
-
-# Cache directories
 wp-content/cache/
-wp-content/backups/
+wp-content/upgrade/
 
-# Logs and debug files
-*.log
-debug.log
+# Ignore dependencies
+node_modules/
+vendor/
 
-# OS / IDE files
+# Ignore system/OS files
 .DS_Store
 Thumbs.db
-.idea/
-.vscode/
-*.swp
-
-# Composer / Node vendor files
-vendor/
-node_modules/
-
-# Environment config
-.env
-.env.*
